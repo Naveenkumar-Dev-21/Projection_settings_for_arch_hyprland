@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "winp"
+version = "1.0.0"
+description = "Windows-style (SUPER+P) display projection switcher for Hyprland"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "PyGObject>=3.42",
+]
+
+[project.scripts]
+winp = "winp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["winp*"]
+

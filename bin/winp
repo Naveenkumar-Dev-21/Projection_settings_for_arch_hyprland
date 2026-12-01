@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""winp launcher -- runs from the source tree or an install prefix."""
+import os
+import sys
+
+_here = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+if os.path.isdir(os.path.join(_here, "winp")):
+    sys.path.insert(0, _here)
+
+from winp.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    sys.exit(main())
